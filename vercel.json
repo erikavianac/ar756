@@ -3,5 +3,15 @@
     "env": {
       "NODE_VERSION": "22"
     }
-  }
+  },
+  "redirects": [
+    { "source": "/links", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/links", "permanent": false },
+    { "source": "/apresentacao", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/apresentacao", "permanent": false },
+    { "source": "/formulario", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/formulario", "permanent": false },
+    { "source": "/regras", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/regras", "permanent": false },
+    { "source": "/parceiro", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/parceiro", "permanent": false },
+    { "source": "/colaborador", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/colaborador", "permanent": false },
+    { "source": "/orcamento/:codigo", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/orcamento/:codigo", "permanent": false },
+    { "source": "/orcamento/:codigo/:resto*", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/orcamento/:codigo/:resto*", "permanent": false }
+  ]
 }
