@@ -11,6 +11,7 @@
     { "source": "/regras", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/regras", "permanent": false },
     { "source": "/parceiro", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/parceiro", "permanent": false },
     { "source": "/colaborador", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/colaborador", "permanent": false },
+    { "source": "/vendedor", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/vendedor", "permanent": false },
     { "source": "/orcamento/:codigo", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/orcamento/:codigo", "permanent": false },
     { "source": "/orcamento/:codigo/:resto*", "destination": "https://event-hub-dashboard.vercel.app/espaco/AR756/orcamento/:codigo/:resto*", "permanent": false }
   ]
